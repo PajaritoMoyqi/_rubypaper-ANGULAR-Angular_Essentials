@@ -1,0 +1,1 @@
+Codes written for practice with the book 『Angular Essential』 by 이웅모. Originally written from 2020-06-07 to 2020-06-08. Archived at 2026-02-14.
